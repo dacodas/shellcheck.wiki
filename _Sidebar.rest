@@ -1,4 +1,4 @@
-[ShellCheck](https://github.com//koalaman/shellcheck/wiki/guerraart8)
+[ShellCheck](https://github.com//koalaman/shellcheck/wiki/)
 
 * Installation
   * [CentOS6](https://github.com/koalaman/shellcheck/wiki/CentOS6)
