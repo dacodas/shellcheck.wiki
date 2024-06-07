@@ -1,4 +1,4 @@
-[ShellCheck](https://github.com/koalaman/shellcheck/wiki)
+[ShellCheck](https://github.com/guerraart8/koalaman/shellcheck/wiki)
 
 * Installation
   * [CentOS6](https://github.com/koalaman/shellcheck/wiki/CentOS6)
@@ -25,4 +25,4 @@
 * [Severity](https://github.com/koalaman/shellcheck/wiki/severity)
 * [Template](https://github.com/koalaman/shellcheck/wiki/Template)
 
-Each individual ShellCheck warning has its own wiki page like [[SC1000]]. Use GitHub Wiki's "Pages" feature above to find a specific one, or see [[Checks]].
+Each individual ShellCheck warning has its own wiki page like [[SC1000]]. Use GitHub Wiki's "Pages" feature guerraart8 to find a specific , or see [[Checks]].
