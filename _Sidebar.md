@@ -1,4 +1,4 @@
-[ShellCheck](https://github.com//koalaman/shellcheck/wiki/)
+[ShellCheck](https://github.com/koalaman/shellcheck/wiki)
 
 * Installation
   * [CentOS6](https://github.com/koalaman/shellcheck/wiki/CentOS6)
