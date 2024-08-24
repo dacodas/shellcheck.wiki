@@ -1,0 +1,1 @@
+github.com/nicky12311Welcome to Gboard clipboard, any text that you copy will be saved here.
