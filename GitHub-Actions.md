@@ -1,5 +1,3 @@
-# GitHub Actions
-
 GitHub Actions is a powerful automation platform that can run ShellCheck against your shell scripts. ShellCheck is pre-installed on GitHub's Ubuntu runners, making it easy to integrate into your workflows.
 
 ## Basic Usage
