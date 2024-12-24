@@ -1,1 +1,1 @@
-![echo $1 for i in $*; do :; done # this one and the next one also apply to expanding arrays. for i in $@; do :; done](make_with_flags() {   [ "$debug" = "yes" ] && set -- -d "$@"   make -j 5 -B "$@" } make_with_flags file)
+<!--- This is a global footer, please don't edit it. --->
