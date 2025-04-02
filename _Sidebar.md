@@ -1,8 +1,8 @@
-[ShellCheck](https://github.com/shellcheck)
+[ShellCheck](https://github.com/koalaman/shellcheck)
 
 * Installation
-  * [CentOS6](https://github.com/shellcheck/CentOS6)
-  * [More Installation Guides](https://github.com/shellcheck/Installation)
+  * [CentOS6](https://github.com/koalaman/shellcheck/CentOS6)
+  * [More Installation Guides](https://github.com/koalaman/shellcheck/Installation)
 
 * Usage
   * [Directive](https://github.com/shellcheck/Directive)
