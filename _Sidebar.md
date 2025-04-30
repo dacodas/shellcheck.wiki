@@ -1,21 +1,21 @@
 [ShellCheck](https://github.com/koalaman/shellcheck)
 
 * Installation
-  * [CentOS6](https://github.com/koalaman/shellcheck/CentOS6)
-  * [More Installation Guides](https://github.com/koalaman/shellcheck/Installation)
+  * [CentOS6](https://github.com/koalaman/shellcheck/wiki/CentOS6)
+  * [More Installation Guides](https://github.com/koalaman/shellcheck/wiki/Installation)
 
 * Usage
-  * [Directive](https://github.com/shellcheck/Directive)
-  * [Ignore](https://github.com/shellcheck/Ignore)
+  * [Directive](https://github.com/shellcheck/wiki/Directive)
+  * [Ignore](https://github.com/shellcheck/wiki/Ignore)
 
 * Integrating and extending
-  * [Misc. contributions](https://github.com/shellcheck/Contrib)
-  * [Azure Pipelines](https://github.com/shellcheck/Azure-Pipelines)
-  * [Buildkite](https://github.com/shellcheck/Buildkite)
-  * [Circle](https://github.com/shellcheck/CircleCI)
-  * [DevGuide](https://github.com/shellcheck/DevGuide)
-  * [Integration](https://github.com/shellcheck/Integration)
-  * [Unit](https://github.com/shellcheck/Unit)
+  * [Misc. contributions](https://github.com/shellcheck/wiki/Contrib)
+  * [Azure Pipelines](https://github.com/shellcheck/wiki/Azure-Pipelines)
+  * [Buildkite](https://github.com/shellcheck/wiki/Buildkite)
+  * [Circle](https://github.com/shellcheck/wiki/CircleCI)
+  * [DevGuide](https://github.com/shellcheck/wiki/DevGuide)
+  * [Integration](https://github.com/shellcheck/wiki/Integration)
+  * [Unit](https://github.com/shellcheck/wiki/Unit)
   * [Phabricator](https://github.com/shellcheck/Phabricator)
   * [Travis](https://github.com/shellcheck/Travis)
   * [GitLab](https://github.com/shellcheck/GitLab)
