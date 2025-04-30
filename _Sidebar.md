@@ -5,17 +5,17 @@
   * [More Installation Guides](https://github.com/koalaman/shellcheck/wiki/Installation)
 
 * Usage
-  * [Directive](https://github.com/shellcheck/wiki/Directive)
-  * [Ignore](https://github.com/shellcheck/wiki/Ignore)
+  * [Directive](https://github.com/koalaman/shellcheck/wiki/Directive)
+  * [Ignore](https://github.com/koalaman/shellcheck/wiki/Ignore)
 
 * Integrating and extending
-  * [Misc. contributions](https://github.com/shellcheck/wiki/Contrib)
-  * [Azure Pipelines](https://github.com/shellcheck/wiki/Azure-Pipelines)
-  * [Buildkite](https://github.com/shellcheck/wiki/Buildkite)
-  * [Circle](https://github.com/shellcheck/wiki/CircleCI)
-  * [DevGuide](https://github.com/shellcheck/wiki/DevGuide)
-  * [Integration](https://github.com/shellcheck/wiki/Integration)
-  * [Unit](https://github.com/shellcheck/wiki/Unit)
+  * [Misc. contributions](https://github.com/koalaman/shellcheck/wiki/Contrib)
+  * [Azure Pipelines](https://github.com/koalaman/shellcheck/wiki/Azure-Pipelines)
+  * [Buildkite](https://github.com/koalaman/shellcheck/wiki/Buildkite)
+  * [Circle](https://github.com/koalaman/shellcheck/wiki/CircleCI)
+  * [DevGuide](https://github.com/koalaman/shellcheck/wiki/DevGuide)
+  * [Integration](https://github.com/koalaman/shellcheck/wiki/Integration)
+  * [Unit](https://github.com/koalaman/shellcheck/wiki/Unit)
   * [Phabricator](https://github.com/shellcheck/Phabricator)
   * [Travis](https://github.com/shellcheck/Travis)
   * [GitLab](https://github.com/shellcheck/GitLab)
