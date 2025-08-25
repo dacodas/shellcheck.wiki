@@ -1,1 +1,1 @@
-<--- This is a global footer, please don't edit it.editted --->
+<!--- This is a global footer, please don't edit it. --->
