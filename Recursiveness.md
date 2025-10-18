@@ -4,6 +4,8 @@ Script could have a `.sh` extension, no extension and have a range of shebang li
 
 * `#!/bin/bash`
 * `#!/bin/sh`
+* `#!/usr/bin/bash`
+* `#!/usr/bin/sh`
 * `#!/usr/bin/env bash`
 * `#!/usr/bin/env sh`
 * etc...
@@ -41,7 +43,7 @@ find /path/to/scripts -type f -exec grep -Eq '^#!(.*/|.*env +)(sh|bash|ksh)' {} 
 ## With Docker
 
 ```sh
-docker run --volume /path/to/scripts:/mnt koalaman/shellcheck-alpine sh -c "find /mnt -name '*.sh' | xargs shellcheck"
+docker run --volume /path/to/scripts:/mnt koalaman/shellcheck-alpine sh -c "find /mnt -name '*.sh' -exec shellcheck {} +"
 ```
 
 ## To exclude file/directory
