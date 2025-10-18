@@ -23,8 +23,9 @@ shopt -s nullglob dotglob
 shellcheck /path/to/scripts/**.{sh,bash,ksh,bashrc,bash_profile,bash_login,bash_logout}
 
 # POSIX
-find /path/to/scripts -type f \( -name '*.sh' -o -name '*.bash' -o -name '*.ksh' -o -name '*.bashrc' -o -name '*.bash_profile' -o -name '*.bash_login' -o -name '*.bash_logout' \) \
-  | xargs shellcheck
+find /path/to/scripts -type f \
+  \( -name '*.sh' -o -name '*.bash' -o -name '*.ksh' -o -name '*.bashrc' -o -name '*.bash_profile' -o -name '*.bash_login' -o -name '*.bash_logout' \) \
+  -exec shellcheck {} +
 ```
 
 ## By shebang
@@ -34,7 +35,7 @@ To check files whose shebang indicate that they are `sh`/`bash`/`ksh` scripts:
 ```sh
 # POSIX
 find /path/to/scripts -type f -exec grep -Eq '^#!(.*/|.*env +)(sh|bash|ksh)' {} \; \
-  | xargs shellcheck
+  -exec shellcheck {} +
 ```
 
 ## With Docker
@@ -48,5 +49,5 @@ docker run --volume /path/to/scripts:/mnt koalaman/shellcheck-alpine sh -c "find
 To exclude files or directories from the search(`find`) results use `! -path`. To exclude `vendor` directory for example:
 
 ```sh
-find /path/to/scripts -type f \( -name '*.sh' \) ! -path '*/vendor/*' | xargs shellcheck -x -s sh
+find /path/to/scripts -type f \( -name '*.sh' \) ! -path '*/vendor/*' -exec shellcheck -x -s sh {} +
 ```
