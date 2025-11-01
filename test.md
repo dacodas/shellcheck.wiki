@@ -1,3 +1,0 @@
-from fastapi.testclient import TestClient; from zq_backend.app import app; c=TestClient(app); import time; print('HEALTH', c.get('/health').status_code); r=c.post('/jobs/submit', json={'job_id':'demo1','spec':{'x':1},'requester':'tester'}); time.sleep(0.2); print('SUBMIT', r.status_code); re=c.get('/events?limit=5'); print('EVENTS', re.status_code, len(re.json()))"
-
-Could not start extension, shellsheck not installed properly!Error: Command failed: shellcheck --version 'shellcheck' is not recognized as an internal or external command, operable program or batch file.
