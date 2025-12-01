@@ -6,7 +6,7 @@ ShellCheck supports additional checks that are not enabled by default. These are
 
 Checks can be enabled in three ways.
 
-First, you can use an `enable` [[directive]] inside a file:
+First, you can use an `enable` [[directive]] inside of a file:
 
 ```sh
 #!/bin/sh
