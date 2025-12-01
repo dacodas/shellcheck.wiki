@@ -4,38 +4,43 @@ ShellCheck supports additional checks that are not enabled by default. These are
 
 ### Enabling an optional check
 
-Checks can be enabled with flags or an `enable` [[directive]] in the file or `.shellcheckrc`:
+Checks can be enabled in three ways.
+
+First, you can use an `enable` [[directive]] inside a file:
 
 ```sh
 #!/bin/sh
+
 # shellcheck enable=require-variable-braces
 echo "$RANDOM"  # Will emit a suggestion to use `${RANDOM}`
 ```
 
-or put `enable=require-variable-braces` in a `.shellcheckrc` in your home directory or project root.
+Second, you can use an `enable` [[directive]] inside a `.shellcheckrc` configuration file in the project root (or in your home directory):
 
-They can also be enabled on the command-line with `-o`:
+```
+enable=require-variable-braces # SC2250
+```
+
+Third, you can enable them on the command-line with `-o`:
 
 ```console
 $ shellcheck -o require-variable-braces myscript
 ```
 
-
 ### Enabling all checks
 
-It's a good idea to enable all warnings with `-Wall` in C, but this is not the case in ShellCheck. Optional checks are more subjective rather than more comprehensive, and may conflict with each other.
+It is a good idea to enable all warnings with `-Wall` in C, but this is not the case in ShellCheck. Optional checks are more subjective rather than more comprehensive, and may conflict with each other.
 
 However, if you for debugging or evaluation purposes want to see what's available, you can enable them with `-o all` or `enable=all` as above.
 
-
 ### Available checks
 
-To see which checks are available in your version of ShellCheck, use the `--list-optional` flag.
+To see which optional checks are available in your version of ShellCheck, use the `--list` flag.
 
-Optional checks as of version 0.10.0:
+Optional checks as of version 0.11.0:
 
 ```console
-$ shellcheck --list-optional
+$ shellcheck --list
 name:    add-default-case
 desc:    Suggest adding a default case in `case` statements
 example: case $? in 0) echo 'Success';; esac
@@ -90,5 +95,4 @@ name:    useless-use-of-cat
 desc:    Check for Useless Use Of Cat (UUOC)
 example: cat foo | grep bar
 fix:     grep bar foo
-
 ```
